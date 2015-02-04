@@ -1,8 +1,5 @@
 **Incomplete:**
 
-* SD card reading/writing on TMS570LS04x using mibSPI
-   * Maybe port [FatFS](http://elm-chan.org/fsw/ff/00index_e.html) or Arduino library?
-
 * MSP430 as I2C master AND SPI slave (for new Accelerometer/Magnetometer)
    * Must port SPI slave code to use UCA, and configure UCB for I2C
 
@@ -22,6 +19,9 @@
 
 * Configure Hercules to communicate w/ XBee via the UART
    * See [SCI](https://github.com/hp09d/SAE-Baja-Data-Acquisition/tree/master/SCI) for up to date prototype
+
+* SD card reading/writing on TMS570LS04x using mibSPI
+   * Currently porting [FatFS](http://elm-chan.org/fsw/ff/00index_e.html) to use mibSPI
 
 **Complete:**
 
